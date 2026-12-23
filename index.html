@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -319,374 +319,6 @@ a {
     transform: translate(4px,-4px);
 }
 
-/* =========================
-   GAMING PAGE
-========================= */
-
-#gamingPage {
-    min-height: 100vh;
-    padding-bottom: 35px;
-}
-
-.gaming-container {
-    width: min(1280px, calc(100% - 64px));
-    margin: 0 auto;
-}
-
-.gaming-topbar {
-    height: 76px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid var(--line);
-    position: relative;
-    z-index: 20;
-}
-
-.gaming-topbar-name {
-    color: #E7EDFF;
-    font-family: "Manrope", sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-.gaming-topbar-link {
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.8px;
-    text-transform: uppercase;
-    transition: color .25s ease;
-}
-
-.gaming-topbar-link:hover {
-    color: var(--cyan);
-}
-
-.page-heading {
-    padding: 45px 0 30px;
-}
-
-.page-eyebrow {
-    color: var(--cyan);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-}
-
-.page-heading h1 {
-    font-family: "Manrope", sans-serif;
-    font-size: clamp(35px, 5vw, 55px);
-    font-weight: 500;
-    letter-spacing: -2px;
-}
-
-.page-heading p:last-child {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
-    margin-top: 8px;
-}
-
-/* CAROUSEL */
-
-.carousel {
-    width: 100%;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: rgba(12,18,34,.92);
-}
-
-.viewport {
-    width: 100%;
-    overflow: hidden;
-    transition: height .35s ease;
-}
-
-.track {
-    display: flex;
-    width: 100%;
-    align-items: flex-start;
-    transition: transform 750ms cubic-bezier(.22,.75,.25,1);
-    will-change: transform;
-}
-
-.slide {
-    flex: 0 0 100%;
-    width: 100%;
-    min-width: 100%;
-    overflow: hidden;
-    background: rgba(12,18,34,.94);
-}
-
-/* GAME BACKGROUND */
-
-.game-visual {
-    height: 510px;
-    width: 100%;
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    padding: 60px 85px;
-    isolation: isolate;
-    overflow: hidden;
-    background-color: #10182D;
-}
-
-.game-visual::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    background-image: var(--game-image);
-    background-size: cover;
-    background-position: center 35%;
-    background-repeat: no-repeat;
-    opacity: .82;
-    transform: scale(1.015);
-}
-
-.game-visual::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5,9,21,.88) 0%,
-            rgba(5,9,21,.55) 48%,
-            rgba(5,9,21,.18) 100%
-        ),
-        linear-gradient(
-            0deg,
-            rgba(5,9,21,.72) 0%,
-            transparent 75%
-        );
-}
-
-.game-copy {
-    max-width: 700px;
-    position: relative;
-    z-index: 2;
-}
-
-.game-index {
-    color: var(--cyan);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 15px;
-}
-
-.game-name {
-    color: #F2F5FF;
-    font-family: "Manrope", sans-serif;
-    font-size: clamp(42px, 6vw, 76px);
-    line-height: 1.08;
-    font-weight: 600;
-    letter-spacing: -2.5px;
-    margin-bottom: 16px;
-}
-
-.game-description {
-    color: rgba(234,240,255,.78);
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-/* FIXED HOME AND ARROWS */
-
-.home-button {
-    position: absolute;
-    top: 24px;
-    left: 25px;
-    z-index: 15;
-    height: 39px;
-    min-width: 91px;
-    padding: 0 19px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #EAF4FF;
-    background: rgba(9,16,33,.78);
-    border: 1px solid rgba(161,192,245,.48);
-    backdrop-filter: blur(10px);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    transition: background .25s ease, color .25s ease;
-    cursor: pointer;
-}
-
-.home-button:hover {
-    color: #07111D;
-    background: var(--cyan);
-    border-color: var(--cyan);
-}
-
-.arrow {
-    position: absolute;
-    z-index: 15;
-    top: 255px;
-    width: 49px;
-    height: 49px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #F1F5FF;
-    background: rgba(8,14,29,.72);
-    border: 1px solid rgba(195,214,255,.5);
-    backdrop-filter: blur(9px);
-    font-size: 24px;
-    cursor: pointer;
-    transition: background .25s ease, color .25s ease, border-color .25s ease;
-}
-
-.arrow:hover {
-    color: #07111D;
-    background: var(--cyan);
-    border-color: var(--cyan);
-}
-
-.arrow-left {
-    left: 24px;
-}
-
-.arrow-right {
-    right: 24px;
-}
-
-.arrow[hidden] {
-    display: none !important;
-}
-
-/* PLAYLIST */
-
-.playlist {
-    padding: 32px 38px 40px;
-    background: linear-gradient(
-        120deg,
-        rgba(18,29,52,.98),
-        rgba(13,21,40,.98)
-    );
-    border-top: 1px solid rgba(151,178,238,.14);
-}
-
-.playlist-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    margin-bottom: 23px;
-}
-
-.playlist-title {
-    font-family: "Manrope", sans-serif;
-    font-size: 22px;
-    font-weight: 600;
-    color: #EDF2FF;
-}
-
-.playlist-total {
-    color: var(--cyan);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.8px;
-    text-transform: uppercase;
-}
-
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 17px;
-}
-
-.video-card {
-    min-width: 0;
-    display: block;
-    background: rgba(7,13,28,.55);
-    border: 1px solid rgba(151,178,238,.14);
-    transition: transform .3s ease, border-color .3s ease;
-}
-
-.video-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(53,217,237,.65);
-}
-
-.thumbnail {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    position: relative;
-    overflow: hidden;
-    background: linear-gradient(135deg, #202C4A, #11182C);
-}
-
-.thumbnail img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform .35s ease;
-}
-
-.video-card:hover .thumbnail img {
-    transform: scale(1.055);
-}
-
-.thumbnail::after {
-    content: "▶";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-size: 23px;
-    text-shadow: 0 2px 12px rgba(0,0,0,.9);
-    pointer-events: none;
-}
-
-.video-name {
-    min-height: 48px;
-    padding: 13px;
-    color: #E4EBFF;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.5;
-}
-
-.empty-playlist {
-    min-height: 155px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 9px;
-    border: 1px solid rgba(151,178,238,.16);
-    background: rgba(7,13,28,.3);
-}
-
-.empty-playlist strong {
-    color: var(--cyan);
-    font-family: "Manrope", sans-serif;
-    font-size: 24px;
-    font-weight: 500;
-}
-
-.empty-playlist span {
-    color: var(--muted);
-    font-size: 10px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
 /* FOOTER */
 
 .footer {
@@ -710,48 +342,386 @@ a {
     letter-spacing: 2px;
 }
 
-.gaming-footer {
-    padding: 34px 20px 10px;
-    color: #8391B0;
-    text-align: center;
-    font-size: 10px;
-    letter-spacing: 2px;
-}
-
 /* =========================
-   RESPONSIVE
+   GAMING PAGE
 ========================= */
 
+#gamingPage {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    z-index: 100;
+    overflow: hidden;
+    background: #080D20;
+}
+
+#gamingPage[hidden] {
+    display: none !important;
+}
+
+.game-viewport {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.game-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 750ms cubic-bezier(.22,.75,.25,1);
+    will-change: transform;
+}
+
+.game-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    height: 100%;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: #10182D;
+}
+
+.game-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: var(--game-image);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transform: scale(1.015);
+}
+
+.game-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5,9,21,.72) 0%,
+            rgba(5,9,21,.30) 48%,
+            rgba(5,9,21,.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5,9,21,.94) 0%,
+            rgba(5,9,21,.45) 30%,
+            transparent 72%
+        );
+}
+
+.game-information {
+    position: absolute;
+    left: 8%;
+    top: 34%;
+    max-width: 720px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.game-index {
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.game-name {
+    color: #F2F5FF;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(42px, 6vw, 82px);
+    line-height: 1.08;
+    font-weight: 600;
+    letter-spacing: -2.5px;
+    margin-bottom: 17px;
+    text-shadow: 0 3px 22px rgba(0,0,0,.4);
+}
+
+.game-description {
+    color: rgba(234,240,255,.82);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* HOME BUTTON */
+
+.game-home {
+    position: fixed;
+    top: 26px;
+    left: 28px;
+    z-index: 30;
+    height: 40px;
+    min-width: 91px;
+    padding: 0 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #EAF4FF;
+    background: rgba(9,16,33,.78);
+    border: 1px solid rgba(161,192,245,.48);
+    backdrop-filter: blur(10px);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background .25s ease, color .25s ease;
+}
+
+.game-home:hover {
+    color: #07111D;
+    background: var(--cyan);
+    border-color: var(--cyan);
+}
+
+/* GAME NAVIGATION ARROWS */
+
+.game-arrow {
+    position: fixed;
+    z-index: 30;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F1F5FF;
+    background: rgba(8,14,29,.72);
+    border: 1px solid rgba(195,214,255,.5);
+    backdrop-filter: blur(9px);
+    font-size: 25px;
+    cursor: pointer;
+    transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.game-arrow:hover {
+    color: #07111D;
+    background: var(--cyan);
+    border-color: var(--cyan);
+}
+
+.game-arrow-left {
+    left: 25px;
+}
+
+.game-arrow-right {
+    right: 25px;
+}
+
+.game-arrow[hidden] {
+    display: none !important;
+}
+
+/* VIDEO STRIP */
+
+.video-area {
+    position: absolute;
+    z-index: 5;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0 7% 38px;
+    pointer-events: none;
+}
+
+.video-area-inner {
+    width: 100%;
+    pointer-events: auto;
+}
+
+.video-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 15px;
+    max-width: 100%;
+}
+
+.video-heading-title {
+    color: #EDF2FF;
+    font-family: "Manrope", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    text-shadow: 0 2px 12px rgba(0,0,0,.7);
+}
+
+.video-heading-total {
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-shadow: 0 2px 10px rgba(0,0,0,.8);
+}
+
+.video-strip {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 3px 2px 13px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(53,217,237,.65) rgba(8,13,32,.4);
+    cursor: grab;
+    -webkit-overflow-scrolling: touch;
+    user-select: none;
+}
+
+.video-strip:active {
+    cursor: grabbing;
+}
+
+.video-strip::-webkit-scrollbar {
+    height: 6px;
+}
+
+.video-strip::-webkit-scrollbar-track {
+    background: rgba(8,13,32,.45);
+}
+
+.video-strip::-webkit-scrollbar-thumb {
+    background: rgba(53,217,237,.65);
+    border-radius: 10px;
+}
+
+.video-card {
+    flex: 0 0 230px;
+    width: 230px;
+    min-width: 230px;
+    display: block;
+    overflow: hidden;
+    background: rgba(7,13,28,.82);
+    border: 1px solid rgba(151,178,238,.27);
+    transition: transform .25s ease, border-color .25s ease;
+    scroll-snap-align: start;
+}
+
+.video-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(53,217,237,.85);
+}
+
+.video-thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #202C4A, #11182C);
+}
+
+.video-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    transition: transform .35s ease;
+}
+
+.video-card:hover .video-thumbnail img {
+    transform: scale(1.055);
+}
+
+.video-thumbnail::after {
+    content: "▶";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 2px 12px rgba(0,0,0,.9);
+    pointer-events: none;
+}
+
+.video-name {
+    min-height: 43px;
+    padding: 11px 12px;
+    color: #E4EBFF;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.coming-soon {
+    position: absolute;
+    left: 8%;
+    bottom: 12%;
+    z-index: 5;
+    color: #EDF2FF;
+    font-family: "Manrope", sans-serif;
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 15px rgba(0,0,0,.8);
+}
+
+.coming-soon span {
+    display: block;
+    margin-top: 8px;
+    color: var(--cyan);
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* RESPONSIVE */
+
 @media (max-width: 850px) {
-    .gaming-container {
-        width: calc(100% - 36px);
+    .game-information {
+        left: 7%;
+        top: 30%;
+        max-width: 78%;
     }
 
-    .game-visual {
-        height: 420px;
-        padding: 45px 35px;
+    .video-area {
+        padding: 0 5% 30px;
     }
 
-    .arrow {
-        top: 210px;
-        width: 42px;
-        height: 42px;
+    .video-card {
+        flex-basis: 205px;
+        width: 205px;
+        min-width: 205px;
     }
 
-    .arrow-left {
-        left: 13px;
+    .game-arrow {
+        width: 43px;
+        height: 43px;
     }
 
-    .arrow-right {
-        right: 13px;
+    .game-arrow-left {
+        left: 15px;
     }
 
-    .playlist {
-        padding: 26px 22px 30px;
-    }
-
-    .video-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .game-arrow-right {
+        right: 15px;
     }
 }
 
@@ -798,54 +768,6 @@ a {
 }
 
 @media (max-width: 520px) {
-    .gaming-container {
-        width: calc(100% - 24px);
-    }
-
-    .gaming-topbar {
-        height: 65px;
-    }
-
-    .game-visual {
-        height: 350px;
-        padding: 35px 22px;
-    }
-
-    .game-name {
-        font-size: 42px;
-        letter-spacing: -1.5px;
-    }
-
-    .arrow {
-        top: 175px;
-        width: 36px;
-        height: 36px;
-        font-size: 19px;
-    }
-
-    .home-button {
-        top: 14px;
-        left: 14px;
-        height: 35px;
-    }
-
-    .playlist {
-        padding: 22px 14px 25px;
-    }
-
-    .playlist-title {
-        font-size: 18px;
-    }
-
-    .video-grid {
-        gap: 10px;
-    }
-
-    .video-name {
-        font-size: 10px;
-        padding: 10px;
-    }
-
     .nav-links {
         gap: 12px;
     }
@@ -857,6 +779,88 @@ a {
 
     .card-title {
         font-size: 27px;
+    }
+
+    .game-home {
+        top: 15px;
+        left: 14px;
+        height: 36px;
+        min-width: 76px;
+        padding: 0 14px;
+        font-size: 9px;
+    }
+
+    .game-information {
+        left: 8%;
+        top: 26%;
+        max-width: 80%;
+    }
+
+    .game-name {
+        font-size: clamp(37px, 10vw, 52px);
+        letter-spacing: -1.5px;
+    }
+
+    .game-index {
+        font-size: 9px;
+    }
+
+    .game-description {
+        font-size: 11px;
+    }
+
+    .game-arrow {
+        top: 48%;
+        width: 36px;
+        height: 36px;
+        font-size: 19px;
+    }
+
+    .game-arrow-left {
+        left: 9px;
+    }
+
+    .game-arrow-right {
+        right: 9px;
+    }
+
+    .video-area {
+        padding: 0 15px 23px;
+    }
+
+    .video-heading {
+        margin-bottom: 10px;
+    }
+
+    .video-heading-title {
+        font-size: 14px;
+    }
+
+    .video-heading-total {
+        font-size: 9px;
+    }
+
+    .video-strip {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .video-card {
+        flex-basis: 175px;
+        width: 175px;
+        min-width: 175px;
+    }
+
+    .video-name {
+        min-height: 39px;
+        padding: 9px;
+        font-size: 10px;
+    }
+
+    .coming-soon {
+        left: 8%;
+        bottom: 12%;
+        font-size: 20px;
     }
 }
 
@@ -875,7 +879,7 @@ a {
 <body>
 
 <!-- =========================
-     HOMEPAGE VIEW
+     HOMEPAGE
 ========================= -->
 
 <div id="homePage">
@@ -980,11 +984,11 @@ a {
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer class="footer">
         <div class="footer-name">Elen Cross</div>
+
         <p class="footer-caption">
             GAMING · PLAYTHROUGHS · WALKTHROUGHS
         </p>
@@ -992,493 +996,374 @@ a {
 
 </div>
 
-
 <!-- =========================
-     GAMING VIEW
+     GAMING PAGE
 ========================= -->
 
 <div id="gamingPage" hidden>
 
-    <div class="gaming-container">
+    <button
+        class="game-home"
+        id="backHome"
+        type="button"
+    >
+        HOME
+    </button>
 
-        <header class="gaming-topbar">
-            <span class="gaming-topbar-name">
-                ELEN CROSS
-            </span>
+    <button
+        class="game-arrow game-arrow-left"
+        id="previous"
+        type="button"
+        aria-label="Previous game"
+        hidden
+    >&#8592;</button>
 
-            <button
-                class="gaming-topbar-link"
-                id="backHomeTop"
-                type="button"
-                style="background:none;border:0;cursor:pointer;"
+    <button
+        class="game-arrow game-arrow-right"
+        id="next"
+        type="button"
+        aria-label="Next game"
+    >&#8594;</button>
+
+    <div class="game-viewport" id="gameViewport">
+
+        <div class="game-track" id="gameTrack">
+
+            <!-- GAME 1: RESIDENT EVIL 2 -->
+
+            <section
+                class="game-slide"
+                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/library_hero.jpg');"
             >
-                ← Back to Home
-            </button>
-        </header>
 
-        <section class="page-heading">
-            <p class="page-eyebrow">
-                Elen Cross Collection
-            </p>
+                <div class="game-information">
+                    <p class="game-index">GAME SERIES / 01</p>
+                    <h1 class="game-name">Resident Evil 2</h1>
+                    <p class="game-description">
+                        Gameplay Playthrough
+                    </p>
+                </div>
 
-            <h1>Gaming</h1>
+                <div class="video-area">
+                    <div class="video-area-inner">
 
-            <p>
-                Choose a game to explore its playthrough playlist.
-            </p>
-        </section>
+                        <div class="video-heading">
+                            <h2 class="video-heading-title">
+                                Resident Evil 2
+                            </h2>
 
-        <main>
+                            <span class="video-heading-total">
+                                4 Videos
+                            </span>
+                        </div>
 
-            <section class="carousel" aria-label="Game carousel">
+                        <div class="video-strip">
 
-                <!-- HOME BUTTON STAYS FIXED -->
-
-                <button
-                    class="home-button"
-                    id="backHomeCarousel"
-                    type="button"
-                >
-                    HOME
-                </button>
-
-                <!-- FIXED CAROUSEL ARROWS -->
-
-                <button
-                    class="arrow arrow-left"
-                    id="previous"
-                    type="button"
-                    aria-label="Previous game"
-                    hidden
-                >&#8592;</button>
-
-                <button
-                    class="arrow arrow-right"
-                    id="next"
-                    type="button"
-                    aria-label="Next game"
-                >&#8594;</button>
-
-                <div class="viewport" id="viewport">
-
-                    <div class="track" id="track">
-
-                        <!-- GAME 1: RESIDENT EVIL 2 -->
-
-                        <article class="slide">
-
-                            <div
-                                class="game-visual"
-                                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/library_hero.jpg');"
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/0fFEg5oqxK8"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=0fFEg5oqxK8"
                             >
-                                <div class="game-copy">
-                                    <p class="game-index">
-                                        Game Series / 01
-                                    </p>
-
-                                    <h2 class="game-name">
-                                        Resident Evil 2
-                                    </h2>
-
-                                    <p class="game-description">
-                                        Gameplay Playthrough
-                                    </p>
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="0fFEg5oqxK8"
+                                        alt="Video Resident Evil 2"
+                                    >
                                 </div>
-                            </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
 
-                            <div class="playlist">
-
-                                <div class="playlist-top">
-                                    <h3 class="playlist-title">
-                                        Resident Evil 2
-                                    </h3>
-
-                                    <span class="playlist-total">
-                                        4 Videos
-                                    </span>
-                                </div>
-
-                                <div class="video-grid">
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/0fFEg5oqxK8"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="0fFEg5oqxK8"
-                                                alt="Resident Evil 2 Part 1"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 2 — Part 1
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/bM6yAcHvns4"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="bM6yAcHvns4"
-                                                alt="Resident Evil 2 Part 2"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 2 — Part 2
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/VC9tkuEW1Sg"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="VC9tkuEW1Sg"
-                                                alt="Resident Evil 2 Part 3"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 2 — Part 3
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/3UOTG2gCl1s"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="3UOTG2gCl1s"
-                                                alt="Resident Evil 2 Part 4"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 2 — Part 4
-                                        </div>
-                                    </a>
-
-                                </div>
-                            </div>
-                        </article>
-
-
-                        <!-- GAME 2: RESIDENT EVIL 4 -->
-
-                        <article class="slide">
-
-                            <div
-                                class="game-visual"
-                                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_hero.jpg');"
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/bM6yAcHvns4"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=bM6yAcHvns4"
                             >
-                                <div class="game-copy">
-                                    <p class="game-index">
-                                        Game Series / 02
-                                    </p>
-
-                                    <h2 class="game-name">
-                                        Resident Evil 4
-                                    </h2>
-
-                                    <p class="game-description">
-                                        Gameplay Playthrough
-                                    </p>
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="bM6yAcHvns4"
+                                        alt="Video Resident Evil 2"
+                                    >
                                 </div>
-                            </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
 
-                            <div class="playlist">
-
-                                <div class="playlist-top">
-                                    <h3 class="playlist-title">
-                                        Resident Evil 4
-                                    </h3>
-
-                                    <span class="playlist-total">
-                                        Coming Soon
-                                    </span>
-                                </div>
-
-                                <div class="empty-playlist">
-                                    <strong>Coming Soon</strong>
-                                    <span>Stay tuned</span>
-                                </div>
-
-                            </div>
-                        </article>
-
-
-                        <!-- GAME 3: RESIDENT EVIL 7 -->
-
-                        <article class="slide">
-
-                            <div
-                                class="game-visual"
-                                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/library_hero.jpg');"
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/VC9tkuEW1Sg"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=VC9tkuEW1Sg"
                             >
-                                <div class="game-copy">
-                                    <p class="game-index">
-                                        Game Series / 03
-                                    </p>
-
-                                    <h2 class="game-name">
-                                        Resident Evil 7
-                                    </h2>
-
-                                    <p class="game-description">
-                                        Gameplay Playthrough
-                                    </p>
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="VC9tkuEW1Sg"
+                                        alt="Video Resident Evil 2"
+                                    >
                                 </div>
-                            </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
 
-                            <div class="playlist">
-
-                                <div class="playlist-top">
-                                    <h3 class="playlist-title">
-                                        Resident Evil 7
-                                    </h3>
-
-                                    <span class="playlist-total">
-                                        6 Videos
-                                    </span>
-                                </div>
-
-                                <div class="video-grid">
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/W3KW-2tuUp8"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="W3KW-2tuUp8"
-                                                alt="Resident Evil 7 Part 1"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 1
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/HKwQ3i1CsKE"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="HKwQ3i1CsKE"
-                                                alt="Resident Evil 7 Part 2"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 2
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/4hnP_XUwHZI"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="4hnP_XUwHZI"
-                                                alt="Resident Evil 7 Part 3"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 3
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/FVExrlZ8qX4"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="FVExrlZ8qX4"
-                                                alt="Resident Evil 7 Part 4"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 4
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/PpYg-IbB3_I"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="PpYg-IbB3_I"
-                                                alt="Resident Evil 7 Part 5"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 5
-                                        </div>
-                                    </a>
-
-                                    <a
-                                        class="video-card"
-                                        href="https://youtu.be/6Z-dGY1vO6Ma"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        <div class="thumbnail">
-                                            <img
-                                                data-video-id="6Z-dGY1vO6Ma"
-                                                alt="Resident Evil 7 Part 6"
-                                            >
-                                        </div>
-                                        <div class="video-name">
-                                            Resident Evil 7 — Part 6
-                                        </div>
-                                    </a>
-
-                                </div>
-                            </div>
-                        </article>
-
-
-                        <!-- GAME 4: HOGWARTS LEGACY -->
-
-                        <article class="slide">
-
-                            <div
-                                class="game-visual"
-                                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/library_hero.jpg');"
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/3UOTG2gCl1s"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=3UOTG2gCl1s"
                             >
-                                <div class="game-copy">
-                                    <p class="game-index">
-                                        Game Series / 04
-                                    </p>
-
-                                    <h2 class="game-name">
-                                        Hogwarts Legacy
-                                    </h2>
-
-                                    <p class="game-description">
-                                        Gameplay Playthrough
-                                    </p>
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="3UOTG2gCl1s"
+                                        alt="Video Resident Evil 2"
+                                    >
                                 </div>
-                            </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
 
-                            <div class="playlist">
-
-                                <div class="playlist-top">
-                                    <h3 class="playlist-title">
-                                        Hogwarts Legacy
-                                    </h3>
-
-                                    <span class="playlist-total">
-                                        Coming Soon
-                                    </span>
-                                </div>
-
-                                <div class="empty-playlist">
-                                    <strong>Coming Soon</strong>
-                                    <span>Stay tuned</span>
-                                </div>
-
-                            </div>
-                        </article>
-
-
-                        <!-- GAME 5: WORLD WAR Z -->
-
-                        <article class="slide">
-
-                            <div
-                                class="game-visual"
-                                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/library_hero.jpg');"
-                            >
-                                <div class="game-copy">
-                                    <p class="game-index">
-                                        Game Series / 05
-                                    </p>
-
-                                    <h2 class="game-name">
-                                        World War Z
-                                    </h2>
-
-                                    <p class="game-description">
-                                        Gameplay Playthrough
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="playlist">
-
-                                <div class="playlist-top">
-                                    <h3 class="playlist-title">
-                                        World War Z
-                                    </h3>
-
-                                    <span class="playlist-total">
-                                        Coming Soon
-                                    </span>
-                                </div>
-
-                                <div class="empty-playlist">
-                                    <strong>Coming Soon</strong>
-                                    <span>Stay tuned</span>
-                                </div>
-
-                            </div>
-                        </article>
-
+                        </div>
                     </div>
                 </div>
+
             </section>
 
-        </main>
+            <!-- GAME 2: RESIDENT EVIL 4 -->
 
-        <footer class="gaming-footer">
-            ELEN CROSS · GAMING COLLECTION
-        </footer>
+            <section
+                class="game-slide"
+                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_hero.jpg');"
+            >
 
+                <div class="game-information">
+                    <p class="game-index">GAME SERIES / 02</p>
+                    <h1 class="game-name">Resident Evil 4</h1>
+                    <p class="game-description">
+                        Gameplay Playthrough
+                    </p>
+                </div>
+
+                <div class="coming-soon">
+                    Coming Soon
+                    <span>Stay tuned</span>
+                </div>
+
+            </section>
+
+            <!-- GAME 3: RESIDENT EVIL 7 -->
+
+            <section
+                class="game-slide"
+                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/library_hero.jpg');"
+            >
+
+                <div class="game-information">
+                    <p class="game-index">GAME SERIES / 03</p>
+                    <h1 class="game-name">Resident Evil 7</h1>
+                    <p class="game-description">
+                        Gameplay Playthrough
+                    </p>
+                </div>
+
+                <div class="video-area">
+                    <div class="video-area-inner">
+
+                        <div class="video-heading">
+                            <h2 class="video-heading-title">
+                                Resident Evil 7
+                            </h2>
+
+                            <span class="video-heading-total">
+                                6 Videos
+                            </span>
+                        </div>
+
+                        <div class="video-strip">
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/W3KW-2tuUp8"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=W3KW-2tuUp8"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="W3KW-2tuUp8"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/HKwQ3i1CsKE"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=HKwQ3i1CsKE"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="HKwQ3i1CsKE"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/4hnP_XUwHZI"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=4hnP_XUwHZI"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="4hnP_XUwHZI"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/FVExrlZ8qX4"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=FVExrlZ8qX4"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="FVExrlZ8qX4"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/PpYg-IbB3_I"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=PpYg-IbB3_I"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="PpYg-IbB3_I"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                            <a
+                                class="video-card"
+                                href="https://youtu.be/6Z-dGY1vO6Ma"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-video-url="https://www.youtube.com/watch?v=6Z-dGY1vO6Ma"
+                            >
+                                <div class="video-thumbnail">
+                                    <img
+                                        data-video-id="6Z-dGY1vO6Ma"
+                                        alt="Video Resident Evil 7"
+                                    >
+                                </div>
+                                <div class="video-name">Memuat judul video...</div>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- GAME 4: HOGWARTS LEGACY -->
+
+            <section
+                class="game-slide"
+                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/library_hero.jpg');"
+            >
+
+                <div class="game-information">
+                    <p class="game-index">GAME SERIES / 04</p>
+                    <h1 class="game-name">Hogwarts Legacy</h1>
+                    <p class="game-description">
+                        Gameplay Playthrough
+                    </p>
+                </div>
+
+                <div class="coming-soon">
+                    Coming Soon
+                    <span>Stay tuned</span>
+                </div>
+
+            </section>
+
+            <!-- GAME 5: WORLD WAR Z -->
+
+            <section
+                class="game-slide"
+                style="--game-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/library_hero.jpg');"
+            >
+
+                <div class="game-information">
+                    <p class="game-index">GAME SERIES / 05</p>
+                    <h1 class="game-name">World War Z</h1>
+                    <p class="game-description">
+                        Gameplay Playthrough
+                    </p>
+                </div>
+
+                <div class="coming-soon">
+                    Coming Soon
+                    <span>Stay tuned</span>
+                </div>
+
+            </section>
+
+        </div>
     </div>
-</div>
 
+</div>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+
+    const homePage = document.getElementById("homePage");
+    const gamingPage = document.getElementById("gamingPage");
+
+    const openGaming = document.getElementById("openGaming");
+    const backHome = document.getElementById("backHome");
+
+    const gameTrack = document.getElementById("gameTrack");
+    const gameViewport = document.getElementById("gameViewport");
+
+    const slides = Array.from(
+        document.querySelectorAll(".game-slide")
+    );
+
+    const previous = document.getElementById("previous");
+    const next = document.getElementById("next");
+
+    let currentSlide = 0;
+    const totalSlides = slides.length;
 
     /* =========================
        PAGE NAVIGATION
     ========================= */
 
-    const homePage = document.getElementById("homePage");
-    const gamingPage = document.getElementById("gamingPage");
-
-    const openGamingButton = document.getElementById("openGaming");
-    const backHomeTop = document.getElementById("backHomeTop");
-    const backHomeCarousel = document.getElementById("backHomeCarousel");
-
     function showHome() {
         gamingPage.hidden = true;
         homePage.hidden = false;
+
+        document.body.style.overflowX = "hidden";
+        document.body.style.overflowY = "auto";
 
         window.scrollTo({
             top: 0,
@@ -1492,6 +1377,8 @@ document.addEventListener("DOMContentLoaded", function () {
         homePage.hidden = true;
         gamingPage.hidden = false;
 
+        document.body.style.overflow = "hidden";
+
         currentSlide = 0;
         updateCarousel();
 
@@ -1503,9 +1390,8 @@ document.addEventListener("DOMContentLoaded", function () {
         history.replaceState(null, "", "#gaming");
     }
 
-    openGamingButton.addEventListener("click", showGaming);
-    backHomeTop.addEventListener("click", showHome);
-    backHomeCarousel.addEventListener("click", showHome);
+    openGaming.addEventListener("click", showGaming);
+    backHome.addEventListener("click", showHome);
 
     document.getElementById("homeNav").addEventListener("click", function (event) {
         event.preventDefault();
@@ -1525,6 +1411,69 @@ document.addEventListener("DOMContentLoaded", function () {
         }, 50);
     });
 
+    /* =========================
+       GAME CAROUSEL
+    ========================= */
+
+    function updateCarousel() {
+        const slideWidth = gameViewport.clientWidth;
+
+        gameTrack.style.transform =
+            "translate3d(-" + (currentSlide * slideWidth) + "px, 0, 0)";
+
+        /*
+         * Slide pertama:
+         * hanya tombol kanan.
+         *
+         * Slide tengah:
+         * tombol kiri dan kanan.
+         *
+         * Slide terakhir:
+         * hanya tombol kiri.
+         */
+
+        previous.hidden = currentSlide === 0;
+        next.hidden = currentSlide === totalSlides - 1;
+    }
+
+    function goToSlide(index) {
+        if (index < 0 || index >= totalSlides) {
+            return;
+        }
+
+        currentSlide = index;
+        updateCarousel();
+    }
+
+    previous.addEventListener("click", function () {
+        goToSlide(currentSlide - 1);
+    });
+
+    next.addEventListener("click", function () {
+        goToSlide(currentSlide + 1);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (gamingPage.hidden) return;
+
+        if (event.key === "ArrowLeft") {
+            goToSlide(currentSlide - 1);
+        }
+
+        if (event.key === "ArrowRight") {
+            goToSlide(currentSlide + 1);
+        }
+
+        if (event.key === "Escape") {
+            showHome();
+        }
+    });
+
+    window.addEventListener("resize", function () {
+        if (!gamingPage.hidden) {
+            updateCarousel();
+        }
+    });
 
     /* =========================
        YOUTUBE THUMBNAILS
@@ -1537,8 +1486,13 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!videoId) return;
 
         const thumbnailOptions = [
-            "https://img.youtube.com/vi/" + encodeURIComponent(videoId) + "/hqdefault.jpg",
-            "https://img.youtube.com/vi/" + encodeURIComponent(videoId) + "/0.jpg"
+            "https://img.youtube.com/vi/" +
+            encodeURIComponent(videoId) +
+            "/hqdefault.jpg",
+
+            "https://img.youtube.com/vi/" +
+            encodeURIComponent(videoId) +
+            "/0.jpg"
         ];
 
         let thumbnailIndex = 0;
@@ -1559,80 +1513,111 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-
     /* =========================
-       GAME CAROUSEL
+       FETCH ACTUAL VIDEO TITLES
     ========================= */
 
-    const track = document.getElementById("track");
-    const viewport = document.getElementById("viewport");
-    const slides = Array.from(document.querySelectorAll(".slide"));
+    document.querySelectorAll(".video-card[data-video-url]").forEach(function (card) {
 
-    const previous = document.getElementById("previous");
-    const next = document.getElementById("next");
+        const videoUrl = card.dataset.videoUrl;
+        const titleElement = card.querySelector(".video-name");
 
-    let currentSlide = 0;
-    const totalSlides = slides.length;
+        if (!videoUrl || !titleElement) return;
 
-    function updateCarousel() {
+        const oembedUrl =
+            "https://www.youtube.com/oembed?url=" +
+            encodeURIComponent(videoUrl) +
+            "&format=json";
 
-        const activeSlide = slides[currentSlide];
+        fetch(oembedUrl)
+            .then(function (response) {
+                if (!response.ok) {
+                    throw new Error("Video title unavailable");
+                }
 
-        const slideWidth = viewport.clientWidth;
+                return response.json();
+            })
+            .then(function (data) {
+                if (data && data.title) {
+                    titleElement.textContent = data.title;
+                } else {
+                    titleElement.textContent = "Lihat video di YouTube";
+                }
+            })
+            .catch(function () {
+                titleElement.textContent = "Lihat video di YouTube";
+            });
 
-        track.style.transform =
-            "translate3d(-" + (currentSlide * slideWidth) + "px, 0, 0)";
-
-        viewport.style.height = activeSlide.offsetHeight + "px";
-
-        previous.hidden = currentSlide === 0;
-        next.hidden = currentSlide === totalSlides - 1;
-
-    }
-
-    function goToSlide(index) {
-
-        if (index < 0 || index >= totalSlides) return;
-
-        currentSlide = index;
-
-        updateCarousel();
-
-    }
-
-    previous.addEventListener("click", function () {
-        goToSlide(currentSlide - 1);
     });
 
-    next.addEventListener("click", function () {
-        goToSlide(currentSlide + 1);
-    });
+    /* =========================
+       HORIZONTAL VIDEO DRAG
+    ========================= */
 
-    document.addEventListener("keydown", function (event) {
+    document.querySelectorAll(".video-strip").forEach(function (strip) {
 
-        if (gamingPage.hidden) return;
+        let isDown = false;
+        let startX = 0;
+        let scrollStart = 0;
+        let moved = false;
 
-        if (event.key === "ArrowLeft") {
-            goToSlide(currentSlide - 1);
+        strip.addEventListener("pointerdown", function (event) {
+
+            if (event.pointerType === "touch") return;
+
+            isDown = true;
+            moved = false;
+
+            startX = event.clientX;
+            scrollStart = strip.scrollLeft;
+
+            strip.setPointerCapture(event.pointerId);
+        });
+
+        strip.addEventListener("pointermove", function (event) {
+
+            if (!isDown) return;
+
+            const distance = event.clientX - startX;
+
+            if (Math.abs(distance) > 5) {
+                moved = true;
+            }
+
+            strip.scrollLeft = scrollStart - distance;
+        });
+
+        function stopDragging() {
+            isDown = false;
         }
 
-        if (event.key === "ArrowRight") {
-            goToSlide(currentSlide + 1);
-        }
+        strip.addEventListener("pointerup", stopDragging);
+        strip.addEventListener("pointercancel", stopDragging);
+        strip.addEventListener("lostpointercapture", stopDragging);
+
+        strip.addEventListener("click", function (event) {
+            if (moved) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+        }, true);
+
+        /* Mouse wheel moves the video row horizontally. */
+
+        strip.addEventListener("wheel", function (event) {
+
+            if (Math.abs(event.deltaY) > Math.abs(event.deltaX)) {
+                strip.scrollLeft += event.deltaY;
+                event.preventDefault();
+            }
+
+        }, { passive: false });
 
     });
 
-    window.addEventListener("resize", function () {
-        if (!gamingPage.hidden) {
-            updateCarousel();
-        }
-    });
-
-    window.addEventListener("load", function () {
-        if (!gamingPage.hidden) {
-            updateCarousel();
-        }
-    });
+    /* =========================
+       INITIAL STATE
+    ========================= */
 
     updateCarousel();
 
